@@ -117,7 +117,7 @@ Vehicles (`src/modules/vehicles`)
 - `POST /api/vehicles` — Create vehicle (admin)
 	- Body example:
 		```json
-		{ "make": "Toyota", "model": "Corolla", "year": 2021, "registrationNumber": "ABC-123", "pricePerDay": 45.0, "available": true }
+		{ "vehicle_name": "Toyota","type":"car", "registration_number": "ABC-123", "daily_rent_price": 45.0, "available": "available" }
 		```
 - `PUT /api/vehicles/:id` — Update vehicle (admin)
 - `DELETE /api/vehicles/:id` — Delete vehicle (admin)
@@ -128,7 +128,7 @@ Bookings (`src/modules/bookings`)
 - `POST /api/bookings` — Create booking
 	- Body example:
 		```json
-		{ "userId": "<user-id>", "vehicleId": "<vehicle-id>", "startDate": "2025-12-20", "endDate": "2025-12-25", "totalPrice": 225.0 }
+		{"vehicle_id": "<vehicle-id>", "rent_start_date": "2025-12-20", "rent_end_date": "2025-12-25" }
 		```
 - `PUT /api/bookings/:id` — Update booking (status, dates)
 - `DELETE /api/bookings/:id` — Cancel booking
