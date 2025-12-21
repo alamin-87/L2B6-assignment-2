@@ -21,7 +21,8 @@ const loginUser = async (email: string, password: string) => {
     jwtSecret as string,
     { expiresIn: "7d" }
   );
-  const bearerToken = `Bearer ${token}`;
+  // const bearerToken = `Bearer ${token}`;
+  const bearerToken = `${token}`;
 
   return { token: bearerToken, user };
   // console.log(token, user);
